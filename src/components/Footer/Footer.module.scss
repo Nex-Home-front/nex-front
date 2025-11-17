@@ -1,0 +1,91 @@
+.footer {
+  background: var(--color-footer-bg);
+  color: var(--color-footer-text);
+  margin-top: 80px;
+  scroll-margin-top: 120px;
+}
+
+.inner {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  padding: 40px 4vw;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.brand {
+  max-width: 520px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-footer-text);
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.brand p {
+  color: var(--color-footer-muted);
+  line-height: 1.5;
+}
+
+.contactList {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding: 0;
+  margin: 0;
+}
+
+.contactList li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.contactList span {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  color: var(--color-footer-muted);
+}
+
+.contactList a {
+  color: var(--color-footer-text);
+  font-weight: 600;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--color-footer-border);
+  padding-top: 16px;
+  font-size: 0.9rem;
+}
+
+.meta a {
+  color: var(--color-footer-text);
+}
+
+@media (max-width: 700px) {
+  .contactList {
+    grid-template-columns: 1fr;
+  }
+
+  .meta {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .footer {
+    scroll-margin-top: 96px;
+  }
+}
+
+
